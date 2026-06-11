@@ -1,0 +1,20 @@
+
+Discount Applied  Total Spend  Age
+----------------  -----------  ---
+TRUE                   1120.2   25
+FALSE                   780.5   38
+FALSE                     720   44
+TRUE                      860   27
+FALSE                     590   39
+
+Discount Applied  Total Spend  Age
+----------------  -----------  ---
+TRUE                      510   32
+TRUE                      980   29
+FALSE                   455.7   36
+TRUE                     1300   31
+
+Discount Applied  Total Spend  Age
+----------------  -----------  ---
+FALSE                     640   41
+

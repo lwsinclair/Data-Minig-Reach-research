@@ -1,0 +1,25 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: DATA customers
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote customers (10 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA grouped
+
+
+NOTE: Read 10 rows from customers.
+NOTE: Wrote grouped (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: ODS plot written: freq_mosaic_satisfaction_level_g_satisfaction_level.spec.json
+NOTE: ODS plot written: freq_mosaic_items_purchased_g_items_purchased.spec.json
+NOTE: PROC FREQ statement used.

@@ -1,0 +1,8 @@
+{
+    "bundle": "t003_stratified_partition",
+    "source_file": "Workspaces/EMWS1/Part/EMTRAINCODE.sas",
+    "source_blob_sha": "7e81c60350b13b1114df78200d858441563c5c7b",
+    "source_commit": "32ad7840ebea46ec17256d0fefd02ce15ad520da",
+    "tier": "real_data",
+    "notes": "Enterprise Miner Data Partition node code used verbatim: PROC FREQ over the stratum variable, PROC SORT, then a seeded (call ranuni, _seed_ 12345) multi-output DATA step that splits records into TRAIN/VALIDATE/TEST stratified on Discount_Applied. EMWS1 libname pointed at the working dir in autoexec; 10-row sample built from the README data dictionary. Deterministic across re-runs (fixed seed)."
+}

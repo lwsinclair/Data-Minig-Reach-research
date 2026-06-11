@@ -1,0 +1,49 @@
+Jenner 0.1.0 (Unlicensed - limited to 100 observations)
+Get a license at https://jenneranalytics.com/license
+
+NOTE: Option OBS changed to 100.
+NOTE: Library EMWS1 assigned path=..
+NOTE: DATA EMWS1.FIMPORT_train
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote EMWS1.FIMPORT_train (10 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC FREQ
+NOTE: Output dataset WORK.Part_FREQ has 2 observations and 2 variables.
+NOTE: PROC FREQ statement used.
+NOTE: PROC SORT data=WORK.Part_FREQ
+
+NOTE: Unlicensed mode - input limited to 100 observations.
+NOTE: Read 2 rows from WORK.Part_FREQ.
+NOTE: Wrote WORK.Part_FREQ (2 rows, 2 columns).
+NOTE: PROC SORT statement used.
+NOTE: DATA WORK.Part_FREQ2
+
+
+NOTE: Read 2 rows from WORK.Part_FREQ.
+NOTE: Wrote WORK.Part_FREQ2 (0 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA EMWS1.Part_TRAIN EMWS1.Part_VALIDATE EMWS1.Part_TEST
+
+NOTE: Multi-output DATA step splits stream into: EMWS1.Part_TRAIN EMWS1.Part_VALIDATE EMWS1.Part_TEST
+
+NOTE: Read 10 rows from EMWS1.FIMPORT_train.
+NOTE: Wrote EMWS1.Part_TRAIN (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=EMWS1.Part_TRAIN
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: PROC PRINT data=EMWS1.Part_VALIDATE
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables
+NOTE: PROC PRINT data=EMWS1.Part_TEST
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables

@@ -1,0 +1,8 @@
+{
+    "bundle": "t001_tree_score_age",
+    "source_file": "Workspaces/EMWS1/Tree/EMFLOWSCORE.sas",
+    "source_blob_sha": "34ee5371e078e40fd6cee8e3153ca967fc538dce",
+    "source_commit": "32ad7840ebea46ec17256d0fefd02ce15ad520da",
+    "tier": "real_data",
+    "notes": "Enterprise Miner Decision Tree scoring code (target=Age), used verbatim. Wrapped in a DATA step reading an 8-row sample built from the README data dictionary plus the grouped levels the Variable Selection node feeds the tree; %DMNORMIP normalizer stubbed in autoexec (EM ships it in sashelp.emmodl). PROC PRINT shows _NODE_, P_Age, R_Age."
+}

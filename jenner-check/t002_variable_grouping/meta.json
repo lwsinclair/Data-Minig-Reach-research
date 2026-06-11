@@ -1,0 +1,8 @@
+{
+    "bundle": "t002_variable_grouping",
+    "source_file": "Workspaces/EMWS1/Varsel/VARSELCODE/G_Satisfaction_Level.sas",
+    "source_blob_sha": "09d01aa0f0dda4076a2f7004c986ec73a5729a99",
+    "source_commit": "32ad7840ebea46ec17256d0fefd02ce15ad520da",
+    "tier": "real_data",
+    "notes": "Two Variable Selection grouping blocks (G_Satisfaction_Level + G_Items_Purchased) used verbatim. Fed a 10-row sample built from the README data dictionary; %DMNORMCP/%DMNORMIP normalizers stubbed in autoexec (EM ships them in sashelp.emmodl). PROC FREq cross-tabs original level vs grouped level."
+}
